@@ -76,3 +76,4 @@ RestoHub Mobile — нативное iOS-приложение для заказ�
 <img width="280" alt="Профиль пользователя" src="https://github.com/user-attachments/assets/6c79a162-0d27-420c-b628-f64e61967a60">
 <p><em>Управление профилем, настройками и историей заказов</em></p>
 </div>
+
